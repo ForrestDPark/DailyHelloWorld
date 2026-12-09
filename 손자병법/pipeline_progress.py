@@ -14,6 +14,8 @@ STATUS_PATH = Path(os.environ.get(
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--job-id", default=os.environ.get("SUNZI_PIPELINE_JOB_ID", ""))
+    parser.add_argument("--chapter-slug", default=os.environ.get("SUNZI_TARGET_CHAPTER_SLUG", ""))
     parser.add_argument("--verse", type=int, required=True)
     parser.add_argument("--mode", choices=("light", "full"), required=True)
     parser.add_argument("--progress", type=int, required=True)
@@ -38,6 +40,8 @@ def main():
     )
     started_at = args.started_at or (previous.get("started_at") if same_run else now)
     payload = {
+        "job_id": args.job_id,
+        "chapter_slug": args.chapter_slug,
         "verse": args.verse,
         "mode": args.mode,
         "progress": max(0, min(100, args.progress)),
