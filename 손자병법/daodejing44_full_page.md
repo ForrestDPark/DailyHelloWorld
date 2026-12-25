@@ -81,6 +81,22 @@ Notion `☯️ 도덕경` 왕필본 정본의 제44장 원문은 `名與身孰�
 
 ### 이경숙의 확인 범위와 분리한 쉬운 풀이
 
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
+[이경숙 확인 자료 범위](https://www.yes24.com/product/goods/428263)
+
 이경숙의 제44장 상세 해설 전문은 공개 확인하지 못했으므로 저자에게 귀속하지 않는 일반 쉬운 풀이이다. 이름은 사람들 사이에서 생기지만 몸은 내가 매일 살아 내는 자리다. 좋은 평판이 삶에 도움을 줄 수는 있어도, 그 평판을 지키려고 잠을 줄이고 몸을 망가뜨리면 중요한 것과 수단이 뒤집힌다. 예를 들어 성과를 인정받기 위해 계속 무리하는 사람은 “이름을 지키는 일”과 “자기를 지키는 일”이 같은지 다시 물어야 한다.
 
 **오쇼의 강설**
