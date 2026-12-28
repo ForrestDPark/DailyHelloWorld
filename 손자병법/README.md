@@ -4,11 +4,11 @@
 
 ## 인수인계 · 고전 암송 원고와 운영 사이트
 
-**2026-12-28 확인. 도덕경 제46장까지 완료했다. 다음 작업은 도덕경 제47장이다.** 이후에는 아래 표의 마지막 발행 페이지와 노션을 다시 열어 그사이 올라온 원고부터 확인한다.
+**2026-12-29 확인. 도덕경 제47장까지 완료했다. 다음 작업은 도덕경 제48장이다.** 이후에는 아래 표의 마지막 발행 페이지와 노션을 다시 열어 그사이 올라온 원고부터 확인한다.
 
 | 작업 | 확인한 발행 범위 | 이어갈 곳 |
 | --- | --- | --- |
-| 도덕경 | [노션 암송 정본](https://app.notion.com/p/3f532a1eae80808da68cf4690b27fe9f)에 81장이 있다. 상세 해설은 [제46장](https://chat.tulpa-chat.site/sunzi/app/verses/119)까지 발행했고, [제46장 분석 페이지](https://app.notion.com/p/44332a1eae8081ce94cee474ad874466)를 원문 토글 안에 배치했다. | 제47장부터 장 번호순으로 한 장씩. |
+| 도덕경 | [노션 암송 정본](https://app.notion.com/p/3f532a1eae80808da68cf4690b27fe9f)에 81장이 있다. 상세 해설은 [제47장](https://chat.tulpa-chat.site/sunzi/app/verses/120)까지 발행했고, [제47장 분석 페이지](https://app.notion.com/p/44432a1eae8081d78a0df8c145de9b40)를 원문 토글 안에 배치했다. | 제48장부터 장 번호순으로 한 장씩. |
 | 장자 외편 제14편 〈천운〉 | [노션 정본](https://app.notion.com/p/42632a1eae808162989becba75feb132)의 30구절 중 [26구절](https://chat.tulpa-chat.site/sunzi/app/verses/180)까지 발행했다. | 27·28구절. 편 안의 번호는 `scripts/next-tianyun.mjs`로 확인한다. |
 | 삼략 | [노션 정본](https://app.notion.com/p/42a32a1eae808178bfbefc942da84a9f)과 운영 사이트에 [상략 12구절](https://chat.tulpa-chat.site/sunzi/app/verses/196)까지 발행했다. | 상략 13구절부터 하루 한 구절씩. 상략·중략·하략 순으로 읽는다. |
 | 장자 내편 | 소요유부터 응제왕까지 [내편 7편](https://chat.tulpa-chat.site/sunzi/app/archive#zhuangzi-inner)을 [노션](https://app.notion.com/p/43732a1eae8081b7a3ffd0a912d50ff2)과 사이트에 정리했다. 사이트 데이터에는 235구절, 문장별 직역 940건이 있고 8구절에 오쇼 출처가 연결돼 있다. | 긴 구절을 편집할 때는 원문 한 문장마다 독음과 직역을 대조한다. 오쇼 직접 강설을 추가할 때는 해당 원문을 실제로 풀이한 대목의 출처를 단다. |
